@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=POAS
+GenericName=Aircraft Tracker
+Comment=Real-time aircraft tracking with radar display
+Exec=poas
+Icon=airplane-mode-symbolic
+Terminal=false
+Categories=Utility;Network;Education;
+Keywords=aircraft;plane;radar;flight;tracker;aviation;opensky;
+StartupNotify=true
